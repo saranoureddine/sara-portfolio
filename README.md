@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sara Nour Eddine — Software Engineering Portfolio
 
-## Getting Started
+Personal portfolio for Sara Nour Eddine, a software engineer focused on full-stack development, backend engineering, enterprise systems, and applied artificial intelligence.
 
-First, run the development server:
+## Technology stack
+
+- Next.js App Router
+- React and TypeScript
+- Tailwind CSS v4 and CSS modules
+- Geist and Geist Mono typography
+- SVG-based technical illustrations and responsive CSS animations
+
+## Portfolio features
+
+- Responsive hero with an animated Python code editor
+- About, professional experience, featured projects, and professional contributions
+- Technical skills represented across frontend, backend, data, and applied AI layers
+- Academic Blueprint education section
+- Animated Contact Portal with email, LinkedIn, GitHub, and CV actions
+- Scroll-aware navigation, reduced-motion support, and keyboard-visible focus states
+- Featured project case-study actions intentionally disabled for Version 1.0 until the detailed pages are complete
+
+## Local development
+
+Use Node.js 22 or newer and npm:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Validation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+git diff --check
+```
 
-## Learn More
+## Public-release notes
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- The downloadable CV is stored at `public/Sara_noureddine_cv.pdf`.
+- Project and research imagery is retained with the existing attribution and reconstructed-visualization captions.
+- Case-study data and reusable components remain in the repository, but their Version 1.0 actions are disabled through `FEATURED_CASE_STUDIES_ENABLED` in `components/projects-data.ts`.
+- Do not commit `.env*`, `.next`, `out`, `build`, `node_modules`, credentials, or temporary files; these are covered by `.gitignore`.
